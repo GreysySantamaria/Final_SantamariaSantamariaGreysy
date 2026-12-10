@@ -1,0 +1,26 @@
+{
+  "name": "final_santamariasantamariagreysy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GreysySantamaria/Final_SantamariaSantamariaGreysy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GreysySantamaria/Final_SantamariaSantamariaGreysy/issues"
+  },
+  "homepage": "https://github.com/GreysySantamaria/Final_SantamariaSantamariaGreysy#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
